@@ -20,7 +20,7 @@ Integração perfeita com outras ferramentas e sistemas utilizados pelas empresa
 6. Riscos:
 
 ### # Não entrega: Há riscos associados ao atraso no desenvolvimento, que poderiam resultar em insatisfação dos clientes e perda de mercado.
-Falhas no software: Bugs ou falhas de software poderiam levar a erros contábeis graves, impactando a credibilidade e confiança dos clientes.
+### Falhas no software: Bugs ou falhas de software poderiam levar a erros contábeis graves, impactando a credibilidade e confiança dos clientes.
 ### # Desenvolvimento complexo: Criar um sistema de contabilidade completo e integrado é desafiador, e a complexidade do desenvolvimento pode levar a atrasos e custos adicionais.
 ### # Aceitação do usuário: Se a interface não for intuitiva ou se o software não atender às necessidades reais dos usuários, a adoção poderá ser baixa.
 Segurança e privacidade: Proteger os dados financeiros é crucial; qualquer falha de segurança pode ter sérias repercussões legais e financeiras.
