@@ -1,40 +1,47 @@
-Caso de Uso: Realizar Compra Online
+Caso de Uso: Gerenciar Operações Contábeis
 
 Descrição:
-Este caso de uso permite que os clientes façam compras online em um site de comércio eletrônico. Os clientes podem selecionar produtos, adicioná-los ao carrinho de compras, fornecer informações de pagamento e concluir a compra.
+Este caso de uso visa permitir que empresas de todos os tamanhos gerenciem suas operações financeiras de forma eficiente e precisa. O software de contabilidade automatizado simplificará e otimizará os processos contábeis, oferecendo funcionalidades essenciais, como lançamento de despesas e receitas, reconciliação bancária automatizada, geração de relatórios financeiros, cálculo de impostos e integração com sistemas de folha de pagamento.
 
 Ator Principal:
-Cliente
+Empresa/Usuário Administrador
 
 Pré-condições:
 
-O cliente está autenticado no sistema.
-O cliente tem um carrinho de compras com itens selecionados.
+O sistema está instalado e acessível.
+A empresa está registrada e possui as informações financeiras iniciais inseridas.
 Fluxo Básico:
 
-O cliente navega pelo catálogo de produtos e seleciona um ou mais itens.
-O cliente adiciona os itens selecionados ao carrinho de compras.
-O sistema exibe o resumo do carrinho de compras com os itens selecionados e o total.
-O cliente revisa o carrinho de compras e faz ajustes, se necessário.
-O cliente inicia o processo de checkout.
-O cliente fornece informações de entrega, incluindo endereço de entrega e método de envio desejado.
-O cliente fornece informações de pagamento, incluindo número do cartão de crédito, data de validade e código de segurança.
-O sistema verifica as informações de pagamento.
-O sistema confirma a compra e exibe um recibo de compra com os detalhes da transação.
-O cliente recebe uma confirmação por email com os detalhes da compra.
+O usuário inicia sessão como administrador do sistema.
+O sistema exibe um painel de controle principal com várias opções de funcionalidades contábeis.
+O usuário seleciona a funcionalidade desejada (por exemplo, lançamento de despesas).
+O sistema fornece um formulário para inserir detalhes das despesas.
+O usuário insere os dados das despesas e salva.
+O sistema atualiza automaticamente os registros contábeis.
+O usuário pode gerar relatórios financeiros personalizáveis com base nas informações inseridas.
+O sistema oferece opções de exportação de relatórios em diferentes formatos.
+O usuário pode configurar integrações com sistemas de folha de pagamento para facilitar o cálculo de salários e impostos.
+O sistema registra todas as atividades e ações do usuário para fins de auditoria.
 Fluxos Alternativos:
 
-Passo 8a: Se as informações de pagamento forem inválidas, o sistema exibirá uma mensagem de erro e solicitará que o cliente corrija as informações.
-Passo 10a: Se o email de confirmação não puder ser enviado, o sistema exibirá uma mensagem de erro, mas a compra ainda será concluída.
+Passo 5a: Se houver erros de entrada de dados, o sistema exibe mensagens de erro e solicita que o usuário corrija os campos necessários.
+Passo 9a: Se a integração com sistemas de folha de pagamento falhar, o sistema exibe uma notificação de erro.
 Pós-condições:
 
-A compra é registrada no sistema.
-O estoque de produtos é atualizado.
-O cliente recebe um email de confirmação da compra.
+As operações financeiras são registradas e atualizadas com precisão.
+Relatórios financeiros estão disponíveis para análise.
+Registros de auditoria são mantidos para fins de conformidade.
 Requisitos Especiais:
 
-O sistema deve ser capaz de lidar com diferentes métodos de pagamento, como cartões de crédito, PayPal, etc.
+O sistema deve suportar diferentes métodos de pagamento e moedas.
+Deve haver um sistema de autenticação seguro para proteger os dados financeiros sensíveis.
 Pontos de Extensão:
 
-Esse caso de uso pode ser estendido para incluir a funcionalidade de aplicação de códigos de desconto.
-Esse caso de uso pode ser estendido para fornecer um histórico de pedidos ao cliente.
+Este caso de uso pode ser estendido para incluir funcionalidades avançadas, como previsão de fluxo de caixa e geração automática de documentos fiscais.
+Riscos:
+
+Não entrega: Atrasos no desenvolvimento podem levar à insatisfação dos clientes e perda de mercado.
+Falhas no software: Bugs ou falhas podem resultar em erros contábeis graves e perda de confiança dos clientes.
+Desenvolvimento complexo: A complexidade do desenvolvimento pode levar a atrasos e custos adicionais.
+Aceitação do usuário: Se a interface não for intuitiva ou o software não atender às necessidades reais dos usuários, a adoção pode ser baixa.
+Segurança e privacidade: A segurança de dados financeiros é crucial; qualquer falha de segurança pode ter sérias repercussões legais e financeiras.
